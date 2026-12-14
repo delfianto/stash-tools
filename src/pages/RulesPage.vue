@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, onMounted } from "vue";
-import { BookOpen, ChevronDown, Save, CheckCircle, AlertCircle, Edit2 } from "lucide-vue-next";
+import { BookOpen, ChevronDown, Save, CheckCircle, AlertCircle, Edit2 } from "@lucide/vue";
 import PageHeader from "@/components/PageHeader.vue";
 
 interface RuleHealth {

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, computed } from "vue";
 import { toast } from "vue-sonner";
-import { ScanLine, Play } from "lucide-vue-next";
+import { ScanLine, Play } from "@lucide/vue";
 import PageHeader from "@/components/PageHeader.vue";
 import { useRenamerStore, type Candidate } from "@/stores/renamer";
 

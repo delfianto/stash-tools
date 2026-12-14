@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted, computed } from "vue";
 import { toast } from "vue-sonner";
-import { Users, ChevronLeft, ChevronRight, ExternalLink } from "lucide-vue-next";
+import { Users, ChevronLeft, ChevronRight, ExternalLink } from "@lucide/vue";
 import PageHeader from "@/components/PageHeader.vue";
 import FilterSelect from "@/components/FilterSelect.vue";
 import StatusBadge from "@/components/StatusBadge.vue";

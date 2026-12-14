@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { onMounted, onUnmounted } from "vue";
-import { Play, Square, Wand2 } from "lucide-vue-next";
+import { Play, Square, Wand2 } from "@lucide/vue";
 import PageHeader from "@/components/PageHeader.vue";
 import FilterSelect from "@/components/FilterSelect.vue";
 import BatchProgress from "@/components/BatchProgress.vue";

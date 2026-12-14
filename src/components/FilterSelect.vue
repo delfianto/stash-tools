@@ -11,7 +11,7 @@ import {
   ComboboxItem,
   ComboboxEmpty,
 } from "reka-ui";
-import { ChevronDown, X } from "lucide-vue-next";
+import { ChevronDown, X } from "@lucide/vue";
 
 const props = defineProps<{
   options: string[];

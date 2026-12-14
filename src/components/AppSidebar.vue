@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { useRoute } from "vue-router";
-import { FolderSync, Tag, Layers, Zap, Users, Wand2, BookOpen } from "lucide-vue-next";
+import { FolderSync, Tag, Layers, Zap, Users, Wand2, BookOpen } from "@lucide/vue";
 
 const route = useRoute();
 

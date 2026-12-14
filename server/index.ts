@@ -1,6 +1,6 @@
 import { Hono } from "hono";
 import { cors } from "hono/cors";
-import { serveStatic } from "hono/bun";
+import { serveStatic } from "@hono/bun";
 import { streamSSE } from "hono/streaming";
 import pino from "pino";
 import { config } from "./config.ts";

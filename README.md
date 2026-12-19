@@ -45,7 +45,7 @@ An in-app JSON editor for `tag-rules.json` and `performer-rules.json`. Shows a l
 | Styling       | [Tailwind CSS v4](https://tailwindcss.com)                                   |
 | State         | [Pinia](https://pinia.vuejs.org)                                             |
 | UI components | [Reka UI](https://reka-ui.com)                                               |
-| Type checking | vue-tsc (strict mode, no `any`, no exceptions, no mercy)                     |
+| Type checking | TypeScript 7 with the Vue content mapper (strict mode)                       |
 
 ---
 

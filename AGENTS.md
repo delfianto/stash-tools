@@ -36,7 +36,7 @@ Run these before marking any task done:
 
 ```bash
 vp check            # must pass with zero errors
-bun run build       # vue-tsc type-check + vp build — must succeed clean
+bun run build       # native TypeScript Vue check + vp build — must succeed clean
 ```
 
 No test suite exists yet. Manual verification against a live Stash instance is required for server-side changes.
@@ -45,7 +45,7 @@ No test suite exists yet. Manual verification against a live Stash instance is r
 
 - **Formatter**: Oxfmt (Prettier-compatible). `vp check --fix` auto-formats. Never hand-format.
 - **Linter**: Oxlint. Fix all warnings — don't suppress with inline comments unless truly unavoidable.
-- **TypeScript**: strict mode, no `any`, no unused vars/params. `noEmit` type-check via `vue-tsc`.
+- **TypeScript**: strict mode, no `any`, no unused vars/params. `noEmit` type-check via `tsc --runExternalCode`.
 - **Vue SFCs**: `<script setup lang="ts">` always. No Options API.
 - **Pinia stores**: composition-style (`defineStore(() => { ... })`), one store per feature.
 - **Comments**: only when the _why_ is non-obvious. No JSDoc, no block comments describing what code does.

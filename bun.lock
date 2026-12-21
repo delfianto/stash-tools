@@ -6,22 +6,22 @@
       "name": "stash-tools",
       "dependencies": {
         "@hono/bun": "1.0.2",
-        "@lucide/vue": "^1.91.0",
+        "@lucide/vue": "^1.94.0",
         "@vueuse/core": "^15.1.0",
         "hono": "^5.0.3",
-        "pinia": "^4.1.0",
+        "pinia": "^4.1.1",
         "pino": "^10.4.0",
         "reka-ui": "^2.12.0",
-        "vue": "^3.5.47",
-        "vue-router": "^5.7.1",
+        "vue": "^3.5.48",
+        "vue-router": "^5.7.6",
         "vue-sonner": "^2.1.0",
         "zod": "^4.6.7",
       },
       "devDependencies": {
         "@tailwindcss/vite": "^4.3.5",
-        "@types/bun": "^1.4.5",
-        "@vitejs/plugin-vue": "^6.1.1",
-        "@vue/content-mapper": "4.0.0-alpha.14",
+        "@types/bun": "^1.5.0",
+        "@vitejs/plugin-vue": "^6.1.2",
+        "@vue/content-mapper": "4.0.0-alpha.15",
         "tailwindcss": "^4.3.5",
         "typescript": "7.1.2",
         "vite": "npm:@voidzero-dev/vite-plus-core@8.4.4001",
@@ -317,7 +317,7 @@
 
     "@vue/compiler-ssr": ["@vue/compiler-ssr@3.5.48", "", { "dependencies": { "@vue/compiler-dom": "3.5.48", "@vue/shared": "3.5.48" } }, "sha512-rxudMgbXZf8jf0/mUsCtEZd8i/M12aaShdDArimKTMq52saExdGsCR33yt7ylSJHwDFVF3WZp/IGnfRCAMFN1Q=="],
 
-    "@vue/content-mapper": ["@vue/content-mapper@4.0.0-alpha.14", "", { "dependencies": { "@vue/compiler-dom": "^3.5.0", "@vue/shared": "^3.5.0", "alien-signals": "^3.2.1", "muggle-string": "^1.0.6", "path-browserify": "^1.0.1", "picomatch": "^4.0.4" }, "peerDependencies": { "typescript": ">=7.1.0-beta || >=7.1.1-0 || >=7.2.0-0" }, "optionalPeers": ["typescript"] }, "sha512-8FOmzsvamO9qXdJPsByN842xBKBZoxMYgUVJPBbvm9UbJfnvbeJPkgRncU/YS2Xx7VMwjQ2w1NJ0O8gEetGSMA=="],
+    "@vue/content-mapper": ["@vue/content-mapper@4.0.0-alpha.15", "", { "dependencies": { "@vue/compiler-dom": "^3.5.0", "@vue/shared": "^3.5.0", "alien-signals": "^3.2.1", "muggle-string": "^1.0.6", "path-browserify": "^1.0.1", "picomatch": "^4.0.4" }, "peerDependencies": { "typescript": ">=7.1.0-beta || >=7.1.1-0 || >=7.2.0-0" }, "optionalPeers": ["typescript"] }, "sha512-7aJ5zoJFKjjuZVc7WWi/JlMMd9xuLiDw/hK8GISH8f3bxs7qvT/lQDzWDOyhXg7jgpUJmBulC6db9zc2p0j0pw=="],
 
     "@vue/devtools-api": ["@vue/devtools-api@8.2.1", "", { "dependencies": { "@vue/devtools-kit": "^8.2.1" } }, "sha512-6u4vXBlIBAC1wMplIZgpyPn7uh/s4Bf6F5bMzvLv+EdJ0aHs/+4B7Ygv864EStQSjRbsRzTko/kUG1A1IejQ3A=="],
 

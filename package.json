@@ -13,7 +13,7 @@
     "prepare": "vp config"
   },
   "dependencies": {
-    "@hono/bun": "1.0.2",
+    "@hono/bun": "1.0.3",
     "@lucide/vue": "^1.91.0",
     "@vueuse/core": "^15.1.0",
     "hono": "^5.0.3",

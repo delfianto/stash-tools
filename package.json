@@ -29,7 +29,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/bun": "^1.5.0",
     "@vitejs/plugin-vue": "^6.1.2",
-    "@vue/content-mapper": "4.0.0-alpha.20",
+    "@vue/content-mapper": "4.0.0-alpha.23",
     "tailwindcss": "^4.3.5",
     "typescript": "7.1.2",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.4.5000",
